@@ -1,0 +1,261 @@
+/*
+BORDER
+default: #ccc;
+normal: #f0f4f9;
+high: #578bde;
+COLOR
+default: #7f7d7f;
+high: #2E3A59;
+*/
+
+
+
+.explain {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+    gap: 1rem 1rem;
+}
+.explain h1 {
+    color: #2E3A59
+}
+.explain .redirPages {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    gap: 0.2rem;
+}
+.explain .redirPages button {
+    background-color: #FCD5CE;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    padding: 0.8rem;
+}
+.explain .redirPages button:hover {
+    border: 2px solid #578bde;
+    
+}
+
+#emailInput {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin: 0.5rem auto;
+}
+#emailInput input[type="email"] {
+    padding: 0.5rem;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+    width: 250px;
+}
+
+#menuForm {
+    display: block;
+}
+#_menuForm {
+    display: block;
+}
+.Menus {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+    gap: 1rem;
+
+}
+
+
+.DailyMenu {
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    background: #FFFFFF;
+    padding: 0.75rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+}
+.DailyMenu p {
+    display: flex;
+    margin: 0;
+    font-size: 1.5rem;
+    color: #2E3A59;
+}
+
+
+.dateInfo {
+    color: #7f7d7f;
+    display: flex;
+    font-size: 1.2rem;
+}
+
+
+.OneMenu {
+    border-bottom: 1px dashed #bbb;
+    border-radius: 0.5rem;
+    display: flex;
+    padding-bottom: 0.5rem;
+    margin: 1rem;
+}
+.OneMenu:hover {
+    background-color: #f2f8ff;  
+}
+.OneMenu pre {
+    color: #2E3A59;
+    font-family: 'Segoe UI';
+    font-size: 1.2rem;
+    margin: 0;
+}
+.OneMenu p {
+    color: #7f7d7f;
+    font-size: 1rem;
+}
+
+
+.OneChoice {
+    border: none;
+    border-radius: 10px;
+    background-color: #f2f8ff;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    height: fit-content;
+    width: fit-content;
+    padding: 1rem;
+    
+}
+.OneChoice:hover {
+    background-color: #deeeff;
+}
+.OneChoice p {
+    font-size: 1rem;
+}
+.OneChoice input {
+    transform: scale(1.5);
+    margin: 0.5rem;
+}
+
+
+.submit {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin: 0.5rem auto;
+}
+
+
+.submit-button {
+    background-color: #deeeff;
+    color: #2E3A59;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    font-weight: 650;
+    padding: 0.75rem 1.5rem;
+    cursor: pointer;
+}
+.submit-button:hover {
+    color: #0b9e2d;
+    border: 2px solid #578bde;
+    background-color: #f2f8ff;
+    
+}
+
+
+button.cancel-choice {
+    background-color: #FCD5CE;
+    border: 2px solid #ccc;
+    color: #7f7d7f;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    padding-inline: 4rem;
+    padding-block: 0.5rem;
+}
+button.cancel-choice:hover {
+    border: 2px solid #578bde;
+    color: #e74c3c;
+    
+}
+
+/* INTERFACES ADMIN ET GESTIONNAIRES */
+
+h1, h2, h3, p, label {
+    color: #7f7d7f;
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+}
+
+body {
+    background-color: #F7F9FC;
+}
+
+
+#MsgBoxOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    display: none;
+    /* caché initialement */
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    /* au-dessus */
+}
+#MsgBox {
+    white-space: pre-line;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    width: 25rem;
+}
+#MsgBoxClose {
+    float: right;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    background: transparent;
+    font-size: 18px;
+    color: #666;
+    width: 2rem;
+}
+.appear {
+    animation: appear 0.5s forwards;
+}
+.disappear {
+    animation: disappear 0.25s forwards;
+}
+@keyframes appear {
+  from { opacity: 0; }
+  to { opacity: 100; }
+}
+@keyframes disappear {
+  from { opacity: 100; }
+  to { opacity: 0; }
+}
+
+
+@media (max-width: 850px) {
+  body {
+    font-size: 16px;
+  }
+}
+@media (min-width: 850px) {
+  body {
+    font-size: 20px;
+    font-weight: 500;
+  }
+}
+
+
+input, button {
+  width: max-content;
+  height: max-content; /* Définit une hauteur uniforme */
+  padding: 0;
+  border: 1px solid black;
+  box-sizing: border-box; /* Inclut padding et border dans les dimensions */
+  font-size: 1rem; /* Assure que la taille de police est la même */
+}

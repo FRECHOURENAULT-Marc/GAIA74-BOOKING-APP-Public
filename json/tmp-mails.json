@@ -1,0 +1,40 @@
+[
+  {
+    "Email": "first@setup",
+    "Id": "00000000000000000000"
+  },
+  {
+    "Email": "xxxxxxxxxxxxxxxxxxx",
+    "tmpId": "943019134f92e56abfe6",
+    "Repas": [
+      [
+        "A",
+        "A"
+      ],
+      [
+        "B",
+        null
+      ],
+      [
+        "A",
+        "A"
+      ],
+      [
+        "A",
+        null
+      ],
+      [
+        null,
+        "B"
+      ],
+      [
+        "B",
+        null
+      ],
+      [
+        "A",
+        null
+      ]
+    ]
+  }
+]

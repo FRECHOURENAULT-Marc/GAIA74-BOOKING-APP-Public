@@ -1,0 +1,227 @@
+[
+  {
+    "Beginning": "2025/06/30",
+    "actual-menu": 3,
+    "actual-cycle": 0,
+    "cycles": 3
+  },
+  {
+    "Start": "2025/07/21",
+    "A0": {
+      "starter": "Tomates mozzarella",
+      "main": "filet de poulet grillé et ratatouille",
+      "dessert": "Mousse citron et meringue"
+    },
+    "B0": {
+      "starter": "Salade de courgettes",
+      "main": "Quiche aux légumes",
+      "dessert": "Fruit de saison"
+    },
+    "A1": {
+      "starter": "Carottes au citron basilic",
+      "main": "Filet de colin aux herbes et pommes vapeur",
+      "dessert": "Fromage blanc"
+    },
+    "B1": {
+      "starter": "Melon",
+      "main": "Omelette et petits pois",
+      "dessert": "Tarte au chocolat"
+    },
+    "A2": {
+      "starter": "Salade verte",
+      "main": "Paëlla",
+      "dessert": "Tarte aux pommes"
+    },
+    "B2": {
+      "starter": "Concombre à la crème ",
+      "main": "Gratin de courgettes ",
+      "dessert": "Fromage"
+    },
+    "A3": {
+      "starter": "Taboulé",
+      "main": "Tarte aux oignons ",
+      "dessert": "Salade de fruits"
+    },
+    "B3": {
+      "starter": "Gaspacho",
+      "main": "Saucisse de volaille écrasé de pommes de terre",
+      "dessert": "Crème vanille"
+    },
+    "A4": {
+      "starter": "Salade de légumes croquants",
+      "main": "Poisson rôti et  riz aux épices",
+      "dessert": "Clafoutis"
+    },
+    "B4": {
+      "starter": "Salade composée",
+      "main": "Tian de légumes",
+      "dessert": "Fruit"
+    },
+    "A5": {
+      "starter": "Coleslaw",
+      "main": "Rôti de dinde et carottes",
+      "dessert": " Flan pâtissier"
+    },
+    "B5": {
+      "starter": "Betteraves en salade",
+      "main": "Crousti'Fromage et semoule",
+      "dessert": "Yaourt nature"
+    },
+    "A6": {
+      "starter": "Salade de riz niçoise",
+      "main": "Sauté de bœuf et pommes de terre rôties",
+      "dessert": "Beignet chocolat"
+    },
+    "B6": {
+      "starter": "Tomates en salade",
+      "main": "Fricassée de légumes et quinoa",
+      "dessert": "Compote et biscuit"
+    }
+  },
+  {
+    "Start": "2025/07/28",
+    "A0": {
+      "starter": "Salade de concombres",
+      "main": "Paupiettes de volaille haricots verts",
+      "dessert": "Fruit"
+    },
+    "B0": {
+      "starter": "Salade verte aux échalotes",
+      "main": "Poisson pané et riz créole",
+      "dessert": "Mousse au caramel"
+    },
+    "A1": {
+      "starter": "Salade de pommes de terre au thon ",
+      "main": "Pizza ",
+      "dessert": "Éclair à la vanille"
+    },
+    "B1": {
+      "starter": "Courgettes en salade à l'estragon",
+      "main": "Merguez semoule",
+      "dessert": "Viennois au café"
+    },
+    "A2": {
+      "starter": "Salade verte",
+      "main": "Meunière de poisson ratatouille",
+      "dessert": "Tarte aux fruits"
+    },
+    "B2": {
+      "starter": "Carottes râpées",
+      "main": "Flan de tomates mozzarella et Ebly",
+      "dessert": "Fromage blanc et confiture"
+    },
+    "A3": {
+      "starter": "Salade de tomates",
+      "main": "Poisson beurre blanc brocolis à la tomate",
+      "dessert": "Tarte aux poires et chocolat"
+    },
+    "B3": {
+      "starter": "Terrine de légumes ",
+      "main": "Galettes pommes de terre et jambon de dinde",
+      "dessert": "Fruit"
+    },
+    "A4": {
+      "starter": "Salade choux rouge aux pommes",
+      "main": "Lasagnes poivrons courgettes",
+      "dessert": "Panna cotta aux fruits"
+    },
+    "B4": {
+      "starter": "Terrine de légumes sauce aïoli",
+      "main": "Croque monsieur à la dinde",
+      "dessert": "Compote "
+    },
+    "A5": {
+      "starter": "Coleslaw",
+      "main": "Sauté de dinde provençal et pennes",
+      "dessert": "Gâteau au chocolat"
+    },
+    "B5": {
+      "starter": "Crudités de saison ",
+      "main": "Poisson du jour et trio de légumes asiatiques",
+      "dessert": "Yaourt aux fruits"
+    },
+    "A6": {
+      "starter": "Salade de pommes de terre au thon _1",
+      "main": "Roti de dinde riz aux légumes",
+      "dessert": "Donuts"
+    },
+    "B6": {
+      "starter": "Salade de betteraves à l'échalote",
+      "main": "Pennes au poisson sauce soleil",
+      "dessert": "Crème dessert vanille"
+    }
+  },
+  {
+    "Start": "2025/07/14",
+    "A0": {
+      "starter": "Taboulé",
+      "main": "Escalope de dinde viennoise, écrasé de carottes persillées",
+      "dessert": "Fruit"
+    },
+    "B0": {
+      "starter": "Salade jour",
+      "main": "Croque monsieur",
+      "dessert": "Brownies"
+    },
+    "A1": {
+      "starter": "Pasteques",
+      "main": "Saucisses de volaille grillées et  jardinière de légumes",
+      "dessert": "Tarte citron"
+    },
+    "B1": {
+      "starter": "Concombre et feta",
+      "main": " Pâtes au pesto",
+      "dessert": "Fromage"
+    },
+    "A2": {
+      "starter": "Salade verte",
+      "main": "Cuisse de poulet et pommes de terre",
+      "dessert": "Mousse au chocolat"
+    },
+    "B2": {
+      "starter": "Macédoine de légumes",
+      "main": "Poisson pané et ratatouille",
+      "dessert": "Yaourt nature"
+    },
+    "A3": {
+      "starter": "Salade de hareng",
+      "main": "Paëlla",
+      "dessert": "Ile flottante caramel "
+    },
+    "B3": {
+      "starter": "Cèleri rémoulade",
+      "main": "Omelette tortilla ",
+      "dessert": "Crème dessert vanille"
+    },
+    "A4": {
+      "starter": "Salade composée",
+      "main": "Steak haché et haricots verts",
+      "dessert": "Fromage"
+    },
+    "B4": {
+      "starter": "Sardines à l'huile",
+      "main": "Brandade de poisson",
+      "dessert": "Tarte aux pommes"
+    },
+    "A5": {
+      "starter": "Salade de tomates",
+      "main": "Steak de poulet et purée",
+      "dessert": "Gateau au chocolat"
+    },
+    "B5": {
+      "starter": "Melon",
+      "main": "Poisson meunière et courgettes à l'ail",
+      "dessert": "Salade de fruits"
+    },
+    "A6": {
+      "starter": "Carottes râpées au citron",
+      "main": "Rondo de poisson à la tomate et haricots verts",
+      "dessert": "Mousse aux fruits rouges meringuée"
+    },
+    "B6": {
+      "starter": "Oeuf mimosa au thon",
+      "main": "Pilons de poulet et pommes de terre sautées",
+      "dessert": "Fromage frais"
+    }
+  }
+]

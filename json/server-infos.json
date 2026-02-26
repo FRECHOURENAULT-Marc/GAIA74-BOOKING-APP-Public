@@ -1,0 +1,18 @@
+{
+  "admin": "xxxxxxxxxxxxxxxxxxx",
+  "kitchen": "xxxxxxxxxxxxxxxxxxx",
+  "site0Key": "xxxxxxxxxxxxxxxxxxx",
+  "site0Name": "La Cordée",
+  "site1Key": "xxxxxxxxxxxxxxxxxxx",
+  "site1Name": "Ma Bohême",
+  "site2Key": "xxxxxxxxxxxxxxxxxxx",
+  "site2Name": "Un autre Site",
+  "sitesToRemove": [],
+  "mailSender": "no.reply.gaia74@gmail.com",
+  "mailPass": "xxxxxxxxxxxxxxx",
+  "billingReceiver": "frechoumarc0@gmail.com",
+  "kitchenReceiver": "frechoumarc0@gmail.com",
+  "serverPort": 3000,
+  "serverIP": "192.168.50.75",
+  "serverPublicURL": "https://lamprey-emerging-mink.ngrok-free.app"
+}

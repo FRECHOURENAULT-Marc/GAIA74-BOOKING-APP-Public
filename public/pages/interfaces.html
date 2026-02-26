@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../img/logo-gaia-icon.ico" sizes="64x64" type="image/x-ico">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css" />
+    <title></title>
+</head>
+
+<body>
+
+    <div id="tenant">
+        <div id="drop-zone" class="HalfLineItem DropZone">
+            Fichier excel (.xlsx) des réservations de la semaine
+        </div>
+        <div id="_drop-zone" class="HalfLineItem DropZone">
+            Fichier excel (.xlsx) des réservations de la semaine prochaine
+        </div>
+
+        <button title="Remplissez les réservations dans ce fichier exemple si celui que vous avez envoyé ne fonctionne pas" class="HalfLineItem GrayButton DarkItem" id="getTenantBackup">
+            Récupérer le fichier excel exemple</button>
+
+        <button title="" class="HalfLineItem GrayButton DarkItem" id="clearTenant">
+            Retirer les réservations</button>
+    </div>
+
+    <div id="booking">
+        <div class="TwoByRowGrid WhiteItem">
+
+            <div class="TwoInOne">
+                <button class="CompleteSpaceItem GrayButton DarkItem" id="getResponseButton">Voir les réservations de la semaine</button>
+                <button class="CompleteSpaceItem GrayButton DarkItem" id="getNextResponseButton">Voir les réservations de la semaine prochaine</button>
+            </div>
+            <div class="TwoInOne">
+                <button class="CompleteSpaceItem GrayButton DarkItem" id="resetButton">Vider les réservations salariés/externes</button>
+                <button class="CompleteSpaceItem GrayButton DarkItem" id="resetPreButton">Vider les pré-réservations salariés/externes</button>
+            </div>
+
+            <form class="TwoInOne" id="getForecastBooking">
+                <button class="CompleteSpaceItem GrayButton DarkItem" type="submit">Estimation de la répartition des repas</button>
+                <input class="CompleteSpaceItem WhiteItem WhiteInput" type="date" name="date" required>
+            </form>
+            <form class="TwoInOne" id="getForecastUsage">
+                <button class="CompleteSpaceItem GrayButton DarkItem" type="submit">Estimation de l'utilisation des repas salariés/externes</button>
+                <input class="CompleteSpaceItem WhiteItem WhiteInput" type="date" name="date" required>
+            </form>
+
+            <button class="TwoInOne GrayButton DarkItem" id="changePreToBooking">Passer les réservations de la semaine prochaine à cette semaine</button>
+            <form class="TwoInOne" id="sendMailForTenant">
+                <button class="CompleteSpaceItem GrayButton DarkItem" type="submit">Envoyer les réservations hebdomadaires des résidents par mail</button>
+                <input class="CompleteSpaceItem WhiteItem WhiteInput" type="mail" name="mail" placeholder="Mail de réception" required>
+            </form>
+
+
+            <button class="TwoInOne GrayButton DarkItem" id="sendQrcode">Envoyer les qr codes du jour (automatique à 9h)</button>
+            <form class="TwoInOne" id="getScanForExtern">
+                <button class="CompleteSpaceItem GrayButton DarkItem" type="submit">Voir les scans hebdomadaires effectués par un salarié/externe</button>
+                <input class="CompleteSpaceItem WhiteItem WhiteInput" type="mail" name="mail" placeholder="Mail salarié/externe" required>
+            </form>
+
+            <form class="FullLineGrid ContainerFlexDirectionX" id="sendStats">
+                <div class="TwoInOne">
+                    <button class="CompleteSpaceItem GrayButton DarkItem" type="submit">Recevoir un récapitulatif des statistiques par mail</button>
+                </div>
+                <div class="TwoInOne">
+                    <input class="HalfSpaceItemW WhiteItem WhiteInput" type="mail" name="mail" placeholder="Mail de réception" required>
+                    <input class="HalfSpaceItemW WhiteItem WhiteInput" type="date" name="date" required>
+                </div>
+            </form>
+
+            <form class="TwoInOne" id="sendDate">
+                <button class="CompleteSpaceItem GrayButton DarkItem" type="submit">Définir la date de début du premier cycle</button>
+                <input class="CompleteSpaceItem WhiteItem WhiteInput" type="date" name="date" required>
+            </form>
+            <form class="TwoInOne" id="sendCycles">
+                <button class="CompleteSpaceItem GrayButton DarkItem" type="submit">Définir le maximum de cycles</button>
+                <input class="CompleteSpaceItem WhiteItem WhiteInput" type="number" name="maxCycles" placeholder="3" required>
+            </form>
+
+            <button class="TwoInOne GrayButton DarkItem" id="refreshMenuButton">Actualiser le menu de cette semaine</button>
+            <button class="TwoInOne GrayButton DarkItem" id="nextWeekButton">Passer à la semaine suivante</button>
+            <button class="TwoInOne GrayButton DarkItem" id="resetCycleButton">Recommencer le cycle des menus</button>
+
+            <pre class="TwoInOne" id="cycle-state">état du cycle des menus...</pre>
+            <div class="TwoInOne DropZone" id="drop-zone">Déposez le fichier excel des menus (.xlsx)</div>
+            <button class="TwoInOne GrayButton DarkItem" title="Remplissez les menus dans ce fichier exemple si celui que vous avez envoyé ne fonctionne pas" id="getPlanningBackup">Récupérer le fichier excel exemple</button>
+
+        </div>
+    </div>
+
+    <div id="admin">
+        <div class="TwoByRowGrid WhiteItem">
+            <button class="TwoInOne GrayButton DarkItem" id="getResponseButton">Voir les réservations de la semaine</button>
+            <button class="TwoInOne GrayButton DarkItem" id="getNextResponseButton">Voir les réservations de la semaine prochaine</button>
+
+            <form class="TwoInOne" id="getForecastBooking">
+                <button class="CompleteSpaceItem GrayButton DarkItem" type="submit">Estimation de la répartition des repas</button>
+                <input class="CompleteSpaceItem WhiteItem WhiteInput" type="date" name="date" required>
+            </form>
+            <form class="TwoInOne" id="getForecastUsage">
+                <button class="CompleteSpaceItem GrayButton DarkItem" type="submit">Estimation de l'utilisation des repas salariés/externes</button>
+                <input class="CompleteSpaceItem WhiteItem WhiteInput" type="date" name="date" required>
+            </form>
+
+            <form class="FullLineGrid" id="sendStats">
+                <div class="TwoInOne">
+                    <button class="CompleteSpaceItem GrayButton DarkItem" type="submit">Recevoir un récapitulatif des statistiques par mail</button>
+                </div>
+                <div class="TwoInOne ContainerFlexDirectionX">
+                    <input class="CompleteSpaceItem WhiteItem WhiteInput" type="mail" name="mail" placeholder="Mail de réception" required>
+                    <input class="CompleteSpaceItem WhiteItem WhiteInput" type="date" name="date" required>
+                </div>
+            </form>
+
+            <form class="TwoInOne" id="changeAdminKey">
+                <button class="CompleteSpaceItem GrayButton DarkItem" type="submit">Modifier la clé d'authentification du compte administrateur</button>
+                <input class="CompleteSpaceItem WhiteItem WhiteInput" type="text" id="newAdminKey" name="adminKey" placeholder="Nouvelle clé" required>
+            </form>
+            <form class="TwoInOne" id="changeKitchenKey">
+                <button class="CompleteSpaceItem GrayButton DarkItem" type="submit">Modifier la clé d'authentification du compte cuisine (accès réservations)</button>
+                <input class="CompleteSpaceItem WhiteItem WhiteInput" id="newKitchenKey" type="text" name="date" placeholder="Nouvelle clé" required>
+            </form>
+
+            <form class="FullLineGrid" id="changeSiteKey">
+                <div class="TwoInOne">
+                    <button class="CompleteSpaceItem GrayButton DarkItem" type="submit">Modifier la clé d'authentification d'un compte dispositif</button>
+                    <input class="CompleteSpaceItem WhiteItem WhiteInput" type="text" id="newSiteKey" name="siteKey" placeholder="Nouvelle clé" required>
+                </div>
+            </form>
+
+            <form class="FullLineGrid" id="deleteSiteKey">
+                <div class="TwoInOne">
+                    <button class="CompleteSpaceItem GrayButton DarkItem" type="submit">Supprimer un compte dispositif</button>
+                </div>
+            </form>
+
+            <form class="FullLineGrid" id="createSite">
+                <div class="TwoInOne">
+                    <button class="HalfLineItem GrayButton DarkItem" type="submit">Créer un compte dispositif (nom du site et clé d'authentification)</button>
+                </div>
+                <div class="TwoInOne">
+                    <input class="CompleteSpaceItem WhiteItem WhiteInput" type="text" id="createSiteName" name="siteName" placeholder="Nouveau nom" required>
+                    <input class="CompleteSpaceItem WhiteItem WhiteInput" type="text" id="createSiteKey" name="siteKey" placeholder="Nouvelle clé" required>
+                </div>
+            </form>
+
+            <form class="TwoInOne" id="changeBillingReceiver">
+                <button class="CompleteSpaceItem GrayButton DarkItem" type="submit">Modifier l'adresse mail de récéption d'aide à la facturation</button>
+                <input class="CompleteSpaceItem WhiteItem WhiteInput" type="email" id="newBilling" name="newBilling" placeholder="Nouveau mail" required>
+            </form>
+            <form class="TwoInOne" id="changeKitchenReceiver">
+                <button class="CompleteSpaceItem GrayButton DarkItem" type="submit">Modifier l'adresse mail de récéption des recapitulatifs cuisine</button>
+                <input class="CompleteSpaceItem WhiteItem WhiteInput" type="email" id="newKitchenReceiver" name="newKitchenReceiver" placeholder="Nouveau mail" required>
+            </form>
+
+            <button class="HalfLineItem GrayButton DarkItem" id="restartServer" title="Permet de régler certains problèmes techniques">
+                Redémarrer le serveur (déconnecte toutes les sessions actives)</button>
+            <button class="HalfLineItem GrayButton DarkItem" id="updateServer">
+                Mettre à jour le logiciel</button>
+
+        </div>
+    </div>
+
+
+</body>
+
+</html>

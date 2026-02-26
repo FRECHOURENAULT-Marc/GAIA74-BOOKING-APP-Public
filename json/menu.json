@@ -1,0 +1,73 @@
+{
+  "Start": "2025/07/14",
+  "A0": {
+    "starter": "Taboulé",
+    "main": "Escalope de dinde viennoise, écrasé de carottes persillées",
+    "dessert": "Fruit"
+  },
+  "B0": {
+    "starter": "Salade jour",
+    "main": "Croque monsieur",
+    "dessert": "Brownies"
+  },
+  "A1": {
+    "starter": "Pasteques",
+    "main": "Saucisses de volaille grillées et  jardinière de légumes",
+    "dessert": "Tarte citron"
+  },
+  "B1": {
+    "starter": "Concombre et feta",
+    "main": " Pâtes au pesto",
+    "dessert": "Fromage"
+  },
+  "A2": {
+    "starter": "Salade verte",
+    "main": "Cuisse de poulet et pommes de terre",
+    "dessert": "Mousse au chocolat"
+  },
+  "B2": {
+    "starter": "Macédoine de légumes",
+    "main": "Poisson pané et ratatouille",
+    "dessert": "Yaourt nature"
+  },
+  "A3": {
+    "starter": "Salade de hareng",
+    "main": "Paëlla",
+    "dessert": "Ile flottante caramel "
+  },
+  "B3": {
+    "starter": "Cèleri rémoulade",
+    "main": "Omelette tortilla ",
+    "dessert": "Crème dessert vanille"
+  },
+  "A4": {
+    "starter": "Salade composée",
+    "main": "Steak haché et haricots verts",
+    "dessert": "Fromage"
+  },
+  "B4": {
+    "starter": "Sardines à l'huile",
+    "main": "Brandade de poisson",
+    "dessert": "Tarte aux pommes"
+  },
+  "A5": {
+    "starter": "Salade de tomates",
+    "main": "Steak de poulet et purée",
+    "dessert": "Gateau au chocolat"
+  },
+  "B5": {
+    "starter": "Melon",
+    "main": "Poisson meunière et courgettes à l'ail",
+    "dessert": "Salade de fruits"
+  },
+  "A6": {
+    "starter": "Carottes râpées au citron",
+    "main": "Rondo de poisson à la tomate et haricots verts",
+    "dessert": "Mousse aux fruits rouges meringuée"
+  },
+  "B6": {
+    "starter": "Oeuf mimosa au thon",
+    "main": "Pilons de poulet et pommes de terre sautées",
+    "dessert": "Fromage frais"
+  }
+}

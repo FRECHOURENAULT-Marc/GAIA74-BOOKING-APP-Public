@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="../img/logo-gaia-icon.ico" sizes="64x64" type="image/x-ico">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="..\css\style.css" />
+  <title>Gestion des réservations</title>
+</head>
+
+<body>
+
+  <form id="menuForm" class="ContainerFlexDirectionY">
+
+    <div class="FullLine SItem ContainerCenterX ContainerCenterY">
+      <button class="HalfSpaceItemW CompleteSpaceItem DarkItem DarkButton HighTextBold" type="submit">Envoyer</button>
+      <button type="button" class="HeighthSpaceItemW ContentSize WhiteItem WhiteButton OtherWeek">Semaine suivante</button>
+    </div>
+
+    <div class="FourByRowGrid WhiteItem">
+      <!--Day 0-->
+      <div class="ContainerFlexDirectionY ContainerCenter CompleteSpaceItem">
+        <div class="Separator"></div>
+        <div class="TenthSpaceItemH ContainerFlexDirectionY ContainerCenter">
+          <div class="HalfSpaceItemH HighTextBold LTextSize">Lundi</div>
+          <div class="HalfSpaceItemH NormalTextBold XTextSize" id="menu0Date">00/00/0000</div>
+        </div>
+        Entrées
+        <!--Starters-->
+        <div id="menu00Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Entrées--<br>
+        </div>
+        <!--Mains-->
+        Plats
+        <div class="Separator"></div>
+        <!--Cancel-->
+        <div class="CompleteSpaceItemW ContainerCenter">
+          <button class="GrayItem GrayButton CompleteSpaceItem ContainerCenter NormalTextBold LTextSize" type="button" id="clear-J0">Annuler</button>
+        </div>
+        <!--A-->
+        <div style="gap: 0.5rem" class="MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="menu010Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat A--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Midi</div>
+              <input type="radio" name="menuChoice00" value="A">
+            </div>
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Soir</div>
+              <input type="radio" name="menuChoice01" value="A">
+            </div>
+          </div>
+        </div>
+        <!--B-->
+        <div style="gap: 0.5rem" class="MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="menu011Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat B--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Midi</div>
+              <input type="radio" name="menuChoice00" value="B">
+            </div>
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Soir</div>
+              <input type="radio" name="menuChoice01" value="B">
+            </div>
+          </div>
+
+        </div>
+        <div class="Separator"></div>
+        <!--Desserts-->
+        Desserts
+        <div id="menu02Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Desserts--<br>
+        </div>
+      </div>
+
+      <!--Day 1-->
+      <div class="ContainerFlexDirectionY ContainerCenter CompleteSpaceItem">
+        <div class="Separator"></div>
+        <div class="TenthSpaceItemH ContainerFlexDirectionY ContainerCenter">
+          <div class="HalfSpaceItemH HighTextBold LTextSize">Mardi</div>
+          <div class="HalfSpaceItemH NormalTextBold XTextSize" id="menu1Date">00/00/0000</div>
+        </div>
+        Entrées
+        <!--Starters-->
+        <div id="menu10Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Entrées--<br>
+        </div>
+        <!--Mains-->
+        Plats
+        <div class="Separator"></div>
+        <!--Cancel-->
+        <div class="CompleteSpaceItemW ContainerCenter">
+          <button class="GrayItem GrayButton CompleteSpaceItem ContainerCenter NormalTextBold LTextSize" type="button" id="clear-J1">Annuler</button>
+        </div>
+        <!--A-->
+        <div style="gap: 0.5rem" class="MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="menu110Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat A--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Midi</div>
+              <input type="radio" name="menuChoice10" value="A">
+            </div>
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Soir</div>
+              <input type="radio" name="menuChoice11" value="A">
+            </div>
+          </div>
+        </div>
+        <!--B-->
+        <div style="gap: 0.5rem" class="MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="menu111Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat B--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Midi</div>
+              <input type="radio" name="menuChoice10" value="B">
+            </div>
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Soir</div>
+              <input type="radio" name="menuChoice11" value="B">
+            </div>
+          </div>
+        </div>
+        <div class="Separator"></div>
+        <!--Desserts-->
+        Desserts
+        <div id="menu12Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Desserts--<br>
+        </div>
+      </div>
+
+      <!--Day 2-->
+      <div class="ContainerFlexDirectionY ContainerCenter CompleteSpaceItem">
+        <div class="Separator"></div>
+        <div class="TenthSpaceItemH ContainerFlexDirectionY ContainerCenter">
+          <div class="HalfSpaceItemH HighTextBold LTextSize">Mercredi</div>
+          <div class="HalfSpaceItemH NormalTextBold XTextSize" id="menu2Date">00/00/0000</div>
+        </div>
+        Entrées
+        <!--Starters-->
+        <div id="menu20Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Entrées--<br>
+        </div>
+        <!--Mains-->
+        Plats
+        <div class="Separator"></div>
+        <!--Cancel-->
+        <div class="CompleteSpaceItemW ContainerCenter">
+          <button class="GrayItem GrayButton CompleteSpaceItem ContainerCenter NormalTextBold LTextSize" type="button" id="clear-J2">Annuler</button>
+        </div>
+        <!--A-->
+        <div style="gap: 0.5rem" class="MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="menu210Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat A--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Midi</div>
+              <input type="radio" name="menuChoice20" value="A">
+            </div>
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Soir</div>
+              <input type="radio" name="menuChoice21" value="A">
+            </div>
+          </div>
+        </div>
+        <!--B-->
+        <div style="gap: 0.5rem" class="MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="menu211Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat B--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Midi</div>
+              <input type="radio" name="menuChoice20" value="B">
+            </div>
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Soir</div>
+              <input type="radio" name="menuChoice21" value="B">
+            </div>
+          </div>
+        </div>
+        <div class="Separator"></div>
+        <!--Desserts-->
+        Desserts
+        <div id="menu22Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Desserts--<br>
+        </div>
+      </div>
+
+      <!--Day 3-->
+      <div class="ContainerFlexDirectionY ContainerCenter CompleteSpaceItem">
+        <div class="Separator"></div>
+        <div class="TenthSpaceItemH ContainerFlexDirectionY ContainerCenter">
+          <div class="HalfSpaceItemH HighTextBold LTextSize">Jeudi</div>
+          <div class="HalfSpaceItemH NormalTextBold XTextSize" id="menu3Date">00/00/0000</div>
+        </div>
+        Entrées
+        <!--Starters-->
+        <div id="menu30Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Entrées--<br>
+        </div>
+        <!--Mains-->
+        Plats
+        <div class="Separator"></div>
+        <!--Cancel-->
+        <div class="CompleteSpaceItemW ContainerCenter">
+          <button class="GrayItem GrayButton CompleteSpaceItem ContainerCenter NormalTextBold LTextSize" type="button" id="clear-J3">Annuler</button>
+        </div>
+        <!--A-->
+        <div style="gap: 0.5rem" class="MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="menu310Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat A--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Midi</div>
+              <input type="radio" name="menuChoice30" value="A">
+            </div>
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Soir</div>
+              <input type="radio" name="menuChoice31" value="A">
+            </div>
+          </div>
+        </div>
+        <!--B-->
+        <div style="gap: 0.5rem" class="MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="menu311Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat B--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Midi</div>
+              <input type="radio" name="menuChoice30" value="B">
+            </div>
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Soir</div>
+              <input type="radio" name="menuChoice31" value="B">
+            </div>
+          </div>
+        </div>
+        <div class="Separator"></div>
+        <!--Desserts-->
+        Desserts
+        <div id="menu32Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Desserts--<br>
+        </div>
+      </div>
+
+      <!--Day 4-->
+      <div class=" ContainerFlexDirectionY ContainerCenter CompleteSpaceItem">
+        <div class="Separator"></div>
+        <div class="TenthSpaceItemH ContainerFlexDirectionY ContainerCenter">
+          <div class="HalfSpaceItemH HighTextBold LTextSize">Vendredi</div>
+          <div class="HalfSpaceItemH NormalTextBold XTextSize" id="menu4Date">00/00/0000</div>
+        </div>
+        Entrées
+        <!--Starters-->
+        <div id="menu40Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Entrées--<br>
+        </div>
+        <!--Mains-->
+        Plats
+        <div class="Separator"></div>
+        <!--Cancel-->
+        <div class="CompleteSpaceItemW ContainerCenter">
+          <button class="GrayItem GrayButton CompleteSpaceItem ContainerCenter NormalTextBold LTextSize" type="button" id="clear-J4">Annuler</button>
+        </div>
+        <!--A-->
+        <div style="gap: 0.5rem" class="MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="menu410Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat A--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Midi</div>
+              <input type="radio" name="menuChoice40" value="A">
+            </div>
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Soir</div>
+              <input type="radio" name="menuChoice41" value="A">
+            </div>
+          </div>
+        </div>
+        <!--B-->
+        <div style="gap: 0.5rem" class="MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="menu411Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat B--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Midi</div>
+              <input type="radio" name="menuChoice40" value="B">
+            </div>
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Soir</div>
+              <input type="radio" name="menuChoice41" value="B">
+            </div>
+          </div>
+        </div>
+        <div class="Separator"></div>
+        <!--Desserts-->
+        Desserts
+        <div id="menu42Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Desserts--<br>
+        </div>
+      </div>
+
+      <!--Day 5-->
+      <div class=" ContainerFlexDirectionY ContainerCenter CompleteSpaceItem">
+        <div class="Separator"></div>
+        <div class="TenthSpaceItemH ContainerFlexDirectionY ContainerCenter">
+          <div class="HalfSpaceItemH HighTextBold LTextSize">Samedi</div>
+          <div class="HalfSpaceItemH NormalTextBold XTextSize" id="menu5Date">00/00/0000</div>
+        </div>
+        Entrées
+        <!--Starters-->
+        <div id="menu50Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Entrées--<br>
+        </div>
+        <!--Mains-->
+        Plats
+        <div class="Separator"></div>
+        <!--Cancel-->
+        <div class="CompleteSpaceItemW ContainerCenter">
+          <button class="GrayItem GrayButton CompleteSpaceItem ContainerCenter NormalTextBold LTextSize" type="button" id="clear-J5">Annuler</button>
+        </div>
+        <!--A-->
+        <div style="gap: 0.5rem" class="MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="menu510Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat A--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Midi</div>
+              <input type="radio" name="menuChoice50" value="A">
+            </div>
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Soir</div>
+              <input type="radio" name="menuChoice51" value="A">
+            </div>
+          </div>
+        </div>
+        <!--B-->
+        <div style="gap: 0.5rem" class="MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="menu511Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat B--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Midi</div>
+              <input type="radio" name="menuChoice50" value="B">
+            </div>
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Soir</div>
+              <input type="radio" name="menuChoice51" value="B">
+            </div>
+          </div>
+        </div>
+        <div class="Separator"></div>
+        <!--Desserts-->
+        Desserts
+        <div id="menu52Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Desserts--<br>
+        </div>
+      </div>
+
+      <!--Day 6-->
+      <div class=" ContainerFlexDirectionY ContainerCenter CompleteSpaceItem">
+        <div class="Separator"></div>
+        <div class="TenthSpaceItemH ContainerFlexDirectionY ContainerCenter">
+          <div class="HalfSpaceItemH HighTextBold LTextSize">Dimanche</div>
+          <div class="HalfSpaceItemH NormalTextBold XTextSize" id="menu6Date">00/00/0000</div>
+        </div>
+        Entrées
+        <!--Starters-->
+        <div id="menu60Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Entrées--<br>
+        </div>
+        <!--Mains-->
+        Plats
+        <div class="Separator"></div>
+        <!--Cancel-->
+        <div class="CompleteSpaceItemW ContainerCenter">
+          <button class="GrayItem GrayButton CompleteSpaceItem ContainerCenter NormalTextBold LTextSize" type="button" id="clear-J6">Annuler</button>
+        </div>
+        <!--A-->
+        <div style="gap: 0.5rem" class="MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="menu610Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat A--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Midi</div>
+              <input type="radio" name="menuChoice60" value="A">
+            </div>
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Soir</div>
+              <input type="radio" name="menuChoice61" value="A">
+            </div>
+          </div>
+        </div>
+        <!--B-->
+        <div style="gap: 0.5rem" class="MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="menu611Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat B--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Midi</div>
+              <input type="radio" name="menuChoice60" value="B">
+            </div>
+            <div class="ContainerFlexDirectionY">
+              <div class="NormalTextBold XTextSize">Soir</div>
+              <input type="radio" name="menuChoice61" value="B">
+            </div>
+          </div>
+        </div>
+        <div class="Separator"></div>
+        <!--Desserts-->
+        Desserts
+        <div id="menu62Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Desserts--<br>
+        </div>
+      </div>
+
+    </div>
+
+  </form>
+
+  <form id="_menuForm" class="ContainerFlexDirectionY">
+
+    <div class="FullLine SItem ContainerCenterX ContainerCenterY">
+      <button class="HalfSpaceItemW CompleteSpaceItem DarkItem DarkButton HighTextBold" type="submit">Envoyer</button>
+      <button type="button" class="HeighthSpaceItemW ContentSize WhiteItem WhiteButton OtherWeek">Semaine précédente</button>
+    </div>
+
+    <div class="FourByRowGrid WhiteItem">
+
+      <!--Day 0-->
+      <div class="ContainerFlexDirectionY ContainerCenter CompleteSpaceItem">
+        <div class="Separator"></div>
+        <div class="TenthSpaceItemH ContainerFlexDirectionY ContainerCenter">
+          <div class="HalfSpaceItemH HighTextBold LTextSize">Lundi</div>
+          <div class="HalfSpaceItemH NormalTextBold XTextSize" id="_menu0Date">00/00/0000</div>
+        </div>
+        Entrées
+        <!--Starters-->
+        <div id="_menu00Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Entrées--<br>
+        </div>
+        <!--Mains-->
+        Plats
+        <div class="Separator"></div>
+        <!--Cancel-->
+        <div class="CompleteSpaceItemW ContainerCenter">
+          <button class="GrayItem GrayButton CompleteSpaceItem ContainerCenter NormalTextBold LTextSize" type="button" id="_clear-J0">Annuler</button>
+        </div>
+        <!--A-->
+        <div style="gap: 0.5rem" class="_MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="_menu010Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat A--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Midi</div>
+            <input type="radio" name="_menuChoice00" value="A">
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Soir</div>
+            <input type="radio" name="_menuChoice01" value="A">
+          </div>
+        </div>
+        <!--B-->
+        <div style="gap: 0.5rem" class="_MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="_menu011Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat B--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Midi</div>
+            <input type="radio" name="_menuChoice00" value="B">
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Soir</div>
+            <input type="radio" name="_menuChoice01" value="B">
+          </div>
+        </div>
+        <div class="Separator"></div>
+        <!--Desserts-->
+        Desserts
+        <div id="_menu02Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Desserts--<br>
+        </div>
+      </div>
+
+      <!--Day 1-->
+      <div class="ContainerFlexDirectionY ContainerCenter CompleteSpaceItem">
+        <div class="Separator"></div>
+        <div class="TenthSpaceItemH ContainerFlexDirectionY ContainerCenter">
+          <div class="HalfSpaceItemH HighTextBold LTextSize">Mardi</div>
+          <div class="HalfSpaceItemH NormalTextBold XTextSize" id="_menu1Date">00/00/0000</div>
+        </div>
+        Entrées
+        <!--Starters-->
+        <div id="_menu10Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Entrées--<br>
+        </div>
+        <!--Mains-->
+        Plats
+        <div class="Separator"></div>
+        <!--Cancel-->
+        <div class="CompleteSpaceItemW ContainerCenter">
+          <button class="GrayItem GrayButton CompleteSpaceItem ContainerCenter NormalTextBold LTextSize" type="button" id="_clear-J1">Annuler</button>
+        </div>
+        <!--A-->
+        <div style="gap: 0.5rem" class="_MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="_menu110Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat A--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Midi</div>
+            <input type="radio" name="_menuChoice10" value="A">
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Soir</div>
+            <input type="radio" name="_menuChoice11" value="A">
+          </div>
+        </div>
+        <!--B-->
+        <div style="gap: 0.5rem" class="_MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="_menu111Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat B--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Midi</div>
+            <input type="radio" name="_menuChoice10" value="B">
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Soir</div>
+            <input type="radio" name="_menuChoice11" value="B">
+          </div>
+        </div>
+        <div class="Separator"></div>
+        <!--Desserts-->
+        Desserts
+        <div id="_menu12Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Desserts--<br>
+        </div>
+      </div>
+
+      <!--Day 2-->
+      <div class="ContainerFlexDirectionY ContainerCenter CompleteSpaceItem">
+        <div class="Separator"></div>
+        <div class="TenthSpaceItemH ContainerFlexDirectionY ContainerCenter">
+          <div class="HalfSpaceItemH HighTextBold LTextSize">Mercredi</div>
+          <div class="HalfSpaceItemH NormalTextBold XTextSize" id="_menu2Date">00/00/0000</div>
+        </div>
+        Entrées
+        <!--Starters-->
+        <div id="_menu20Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Entrées--<br>
+        </div>
+        <!--Mains-->
+        Plats
+        <div class="Separator"></div>
+        <!--Cancel-->
+        <div class="CompleteSpaceItemW ContainerCenter">
+          <button class="GrayItem GrayButton CompleteSpaceItem ContainerCenter NormalTextBold LTextSize" type="button" id="_clear-J2">Annuler</button>
+        </div>
+        <!--A-->
+        <div style="gap: 0.5rem" class="_MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="_menu210Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat A--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Midi</div>
+            <input type="radio" name="_menuChoice20" value="A">
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Soir</div>
+            <input type="radio" name="_menuChoice21" value="A">
+          </div>
+        </div>
+        <!--B-->
+        <div style="gap: 0.5rem" class="_MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="_menu211Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat B--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Midi</div>
+            <input type="radio" name="_menuChoice20" value="B">
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Soir</div>
+            <input type="radio" name="_menuChoice21" value="B">
+          </div>
+        </div>
+        <div class="Separator"></div>
+        <!--Desserts-->
+        Desserts
+        <div id="_menu22Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Desserts--<br>
+        </div>
+      </div>
+
+      <!--Day 3-->
+      <div class="ContainerFlexDirectionY ContainerCenter CompleteSpaceItem">
+        <div class="Separator"></div>
+        <div class="TenthSpaceItemH ContainerFlexDirectionY ContainerCenter">
+          <div class="HalfSpaceItemH HighTextBold LTextSize">Jeudi</div>
+          <div class="HalfSpaceItemH NormalTextBold XTextSize" id="_menu3Date">00/00/0000</div>
+        </div>
+        Entrées
+        <!--Starters-->
+        <div id="_menu30Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Entrées--<br>
+        </div>
+        <!--Mains-->
+        Plats
+        <div class="Separator"></div>
+        <!--Cancel-->
+        <div class="CompleteSpaceItemW ContainerCenter">
+          <button class="GrayItem GrayButton CompleteSpaceItem ContainerCenter NormalTextBold LTextSize" type="button" id="_clear-J3">Annuler</button>
+        </div>
+        <!--A-->
+        <div style="gap: 0.5rem" class="_MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="_menu310Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat A--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Midi</div>
+            <input type="radio" name="_menuChoice30" value="A">
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Soir</div>
+            <input type="radio" name="_menuChoice31" value="A">
+          </div>
+        </div>
+        <!--B-->
+        <div style="gap: 0.5rem" class="_MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="_menu311Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat B--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Midi</div>
+            <input type="radio" name="_menuChoice30" value="B">
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Soir</div>
+            <input type="radio" name="_menuChoice31" value="B">
+          </div>
+        </div>
+        <div class="Separator"></div>
+        <!--Desserts-->
+        Desserts
+        <div id="_menu32Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Desserts--<br>
+        </div>
+      </div>
+
+      <!--Day 4-->
+      <div class=" ContainerFlexDirectionY ContainerCenter CompleteSpaceItem">
+        <div class="Separator"></div>
+        <div class="TenthSpaceItemH ContainerFlexDirectionY ContainerCenter">
+          <div class="HalfSpaceItemH HighTextBold LTextSize">Vendredi</div>
+          <div class="HalfSpaceItemH NormalTextBold XTextSize" id="_menu4Date">00/00/0000</div>
+        </div>
+        Entrées
+        <!--Starters-->
+        <div id="_menu40Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Entrées--<br>
+        </div>
+        <!--Mains-->
+        Plats
+        <div class="Separator"></div>
+        <!--Cancel-->
+        <div class="CompleteSpaceItemW ContainerCenter">
+          <button class="GrayItem GrayButton CompleteSpaceItem ContainerCenter NormalTextBold LTextSize" type="button" id="_clear-J4">Annuler</button>
+        </div>
+        <!--A-->
+        <div style="gap: 0.5rem" class="_MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="_menu410Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat A--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Midi</div>
+            <input type="radio" name="_menuChoice40" value="A">
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Soir</div>
+            <input type="radio" name="_menuChoice41" value="A">
+          </div>
+        </div>
+        <!--B-->
+        <div style="gap: 0.5rem" class="_MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="_menu411Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat B--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Midi</div>
+            <input type="radio" name="_menuChoice40" value="B">
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Soir</div>
+            <input type="radio" name="_menuChoice41" value="B">
+          </div>
+        </div>
+        <div class="Separator"></div>
+        <!--Desserts-->
+        Desserts
+        <div id="_menu42Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Desserts--<br>
+        </div>
+      </div>
+
+      <!--Day 5-->
+      <div class=" ContainerFlexDirectionY ContainerCenter CompleteSpaceItem">
+        <div class="Separator"></div>
+        <div class="TenthSpaceItemH ContainerFlexDirectionY ContainerCenter">
+          <div class="HalfSpaceItemH HighTextBold LTextSize">Samedi</div>
+          <div class="HalfSpaceItemH NormalTextBold XTextSize" id="_menu5Date">00/00/0000</div>
+        </div>
+        Entrées
+        <!--Starters-->
+        <div id="_menu50Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Entrées--<br>
+        </div>
+        <!--Mains-->
+        Plats
+        <div class="Separator"></div>
+        <!--Cancel-->
+        <div class="CompleteSpaceItemW ContainerCenter">
+          <button class="GrayItem GrayButton CompleteSpaceItem ContainerCenter NormalTextBold LTextSize" type="button" id="_clear-J5">Annuler</button>
+        </div>
+        <!--A-->
+        <div style="gap: 0.5rem" class="_MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="_menu510Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat A--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Midi</div>
+            <input type="radio" name="_menuChoice50" value="A">
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Soir</div>
+            <input type="radio" name="_menuChoice51" value="A">
+          </div>
+        </div>
+        <!--B-->
+        <div style="gap: 0.5rem" class="_MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="_menu511Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat B--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Midi</div>
+            <input type="radio" name="_menuChoice50" value="B">
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Soir</div>
+            <input type="radio" name="_menuChoice51" value="B">
+          </div>
+        </div>
+        <div class="Separator"></div>
+        <!--Desserts-->
+        Desserts
+        <div id="_menu52Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Desserts--<br>
+        </div>
+      </div>
+
+      <!--Day 6-->
+      <div class=" ContainerFlexDirectionY ContainerCenter CompleteSpaceItem">
+        <div class="Separator"></div>
+        <div class="TenthSpaceItemH ContainerFlexDirectionY ContainerCenter">
+          <div class="HalfSpaceItemH HighTextBold LTextSize">Dimanche</div>
+          <div class="HalfSpaceItemH NormalTextBold XTextSize" id="_menu6Date">00/00/0000</div>
+        </div>
+        Entrées
+        <!--Starters-->
+        <div id="_menu60Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Entrées--<br>
+        </div>
+        <!--Mains-->
+        Plats
+        <div class="Separator"></div>
+        <!--Cancel-->
+        <div class="CompleteSpaceItemW ContainerCenter">
+          <button class="GrayItem GrayButton CompleteSpaceItem ContainerCenter NormalTextBold LTextSize" type="button" id="_clear-J6">Annuler</button>
+        </div>
+        <!--A-->
+        <div style="gap: 0.5rem" class="_MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="_menu610Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat A--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Midi</div>
+            <input type="radio" name="_menuChoice60" value="A">
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Soir</div>
+            <input type="radio" name="_menuChoice61" value="A">
+          </div>
+        </div>
+        <!--B-->
+        <div style="gap: 0.5rem" class="_MenuToSelect QuarterSpaceItemH DarkItem ContainerCenterY ContainerCenterRight ContainerFlexDirectionX">
+          <div id="_menu611Details" class="CompleteSpaceItem ContainerCenter NormalTextBold MTextSize">
+            --Plat B--<br>
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Midi</div>
+            <input type="radio" name="_menuChoice60" value="B">
+          </div>
+          <div class="ContainerFlexDirectionY">
+            <div class="NormalTextBold XTextSize">Soir</div>
+            <input type="radio" name="_menuChoice61" value="B">
+          </div>
+        </div>
+        <div class="Separator"></div>
+        <!--Desserts-->
+        Desserts
+        <div id="_menu62Details" class="DarkItem SixthSpaceItemH ContainerCenter NormalTextBold MTextSize">
+          --Desserts--<br>
+        </div>
+      </div>
+
+    </div>
+
+  </form>
+
+</body>
+
+</html>

@@ -1,0 +1,27 @@
+# Process files
+controller/server.pid
+
+# Logs
+data/logs.txt
+
+# Sensitive files
+.env
+.env.local
+.env.*.local
+config/secrets.*
+credentials/
+tokens/
+
+# Backup and temporary files
+backup/
+*.tmp
+*.bak
+.DS_Store
+node_modules/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
